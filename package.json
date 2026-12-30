@@ -1,0 +1,42 @@
+{
+  "name": "ask-the-ceo-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A fully autonomous CEO as a local MCP server",
+  "author": "PapiSpielt",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PapiSpielt/ask-the-ceo.git"
+  },
+  "homepage": "https://github.com/PapiSpielt/ask-the-ceo#readme",
+  "bugs": "https://github.com/PapiSpielt/ask-the-ceo/issues",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "ceo",
+    "satire"
+  ],
+  "bin": {
+    "ask-the-ceo-mcp": "dist/server/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "phrases": "node scripts/build-phrases.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node scripts/test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "@anthropic-ai/mcpb": "^2.1.2",
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "esbuild": "^0.28.2",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,1046 @@
+# It's better to {} than to {}.
+have a decision and adapt later|have no decision
+fail fast|succeed slowly
+ask for forgiveness|ask for a budget
+be roughly right by Friday|be exactly right by Monday
+launch something broken|polish something secret
+pivot in public|plan in private
+over-communicate|be understood
+have a bold vision|have a working product
+move in the wrong direction together|move in the right direction alone
+own the narrative|own the problem
+disrupt ourselves|be disrupted by our own interns
+be first to market|be welcome in the market
+set an impossible goal|miss a possible one
+have too many priorities|have to choose one
+schedule a meeting|suffer an unsupervised thought
+trust my gut|read the appendix
+hire for attitude|pay for skill
+have a strategy we ignore|ignore not having a strategy
+be loud and aligned|be quiet and correct
+burn the boats|maintain the boats
+reorganise now|explain the last reorganisation
+double down|write down
+think outside the box|pay for the box
+sail into the storm|update the sailing guidelines
+# We don't have {}, we have {}.
+problems|opportunities
+layoffs|alumni
+failures|learnings
+bugs|surprise features
+employees|a family with quarterly targets
+silos|centres of excellence with doors
+deadlines|commitments with emotional weight
+competitors|future acquisitions
+losses|pre-profits
+meetings|alignment experiences
+customers|partners who happen to pay
+a burnout issue|a passion surplus
+overtime|bonus collaboration
+technical debt|leveraged engineering
+budget cuts|focus funding
+complaints|unsolicited roadmap input
+chaos|dynamic structure
+a hiring freeze|a talent pause for reflection
+bosses|servant leaders with parking spaces
+delays|extended anticipation windows
+a plan B|a plan A with resilience
+weaknesses|growth-stage strengths
+turnover|a very active alumni network
+an exit strategy|an entrance strategy facing backwards
+# {} is the new {}.
+Uncertainty|roadmap
+Trust|currency
+Speed|strategy
+Data|oil, and I own a very small car
+Purpose|profit, once profit comes back
+Agility|planning
+Empathy|KPI
+Silence|feedback
+Monday|Sunday evening
+Resilience|headcount
+Collaboration|competition
+AI|electricity, and I also don't understand electricity
+Ambiguity|clarity
+Curiosity|expertise
+Done|perfect
+Less|more, especially in the canteen
+Lean|understaffed
+Authenticity|professionalism
+The journey|deliverable
+Culture|bonus
+Listening|talking, and let me talk about that for an hour
+Storytelling|accounting
+Hustle|sleep
+Vulnerability|power pose
+# At the end of the day, {}.
+it's the end of the day
+execution eats strategy for lunch
+culture eats execution for breakfast
+it all comes down to people, and the spreadsheet they appear in
+we are all in sales
+the customer pays for my chair
+it's about moving the needle
+numbers don't lie, but they do take feedback
+it is what it is, but scalable
+we win as a team and I present as an individual
+value has to be unlocked by somebody, and that somebody is Q3
+the buck stops near me
+perception is a deliverable
+there is no I in team, but there is one in CEO if you believe
+we're building the plane while flying it
+nobody ever got fired for forming a committee
+alignment beats correctness
+the only bad decision is the one with minutes
+growth is a mindset, and also a contractual obligation
+we have to land the plane, the ship and the message
+simplicity is complicated
+a rising tide lifts all stock options
+the market will tell us what we meant
+passion scales and salaries don't
+# Let's {}.
+take this offline
+circle back once the circle has been defined
+put a pin in it and then lose the pin
+run it up the flagpole and see who salutes
+not boil the ocean, just gently warm it
+open the kimono, but keep it compliant
+peel the onion until everyone is crying
+double-click on that
+zoom out until the problem is invisible
+get our ducks in a row and then restructure the ducks
+socialise the idea until nobody remembers whose it was
+park that in the parking lot, which is now full
+move the goalposts closer to the brand
+unpack that without putting it back
+level-set before we level up
+touch base, then touch grass, then touch base about the grass
+take a 30,000-foot view and expense the flight
+sharpen the pencil and cut the pencil budget
+sync before the pre-sync
+make this our north star, next to the other seven north stars
+pick the low-hanging fruit and call it a harvest
+think big, start small and bill medium
+have a quick chat, everyone, ninety minutes, cameras on
+whiteboard this until the cleaning staff intervenes
+crawl, walk, run, and then hold a retro about running
+# We need to {}.
+lean in, and then lean further, until HR gets involved
+break down silos and build bridges out of them
+leverage our leverage
+synergise the synergies
+move from doing digital to being digital
+be more agile, so I've written a five-year plan for it
+think like a start-up and approve like a ministry
+eat our own dog food and call it a tasting menu
+do more with less, starting with less
+shift left, scale up and drill down, ideally at the same time
+bring our whole selves to work and leave our opinions at reception
+get comfortable being uncomfortable, except in my office
+stop working in the business and start working above it
+have fewer meetings, so I've scheduled a series on it
+own our destiny on a leasing basis
+future-proof the past
+turn this tanker around with a very inspiring paddle
+right-size our expectations of right-sizing
+stay hungry, and that is why we closed the canteen
+delight the customer before legal can respond
+democratise decision making once I've decided how
+operationalise the vision and visualise the operations
+connect the dots, monetise the dots and sunset the dots
+be obsessed with the customer in a way that passes a background check
+create a sense of urgency by the end of next year
+# My door is always open, {}.
+because the office is open-plan
+but I'm rarely behind it
+but please book the threshold via my assistant
+it was removed in the cost programme
+and so is the round of redundancies
+unless it is closed, which is also a message
+which is why I work from the lake house
+and the draught is part of our culture
+as long as you bring solutions
+between 7:00 and 7:04
+and the feedback goes straight out the window
+metaphorically, and only in the annual report
+but the badge reader has concerns
+for anyone with fewer than three slides
+since facilities lost the key
+except during strategy season, which is all of them
+and I consider that my contribution to transparency
+but the calendar behind it isn't
+provided the topic is good news
+so let's call that a wellness benefit
+# As a leader, {}.
+I take full responsibility and have delegated it
+I listen to understand, and then I say what I was going to say
+I surround myself with people smarter than me and then overrule them
+I don't micromanage, I just notice every comma
+I bring the weather, and today I'm bringing fog
+I am paid to be confident, not to be right
+I make the tough calls from a soft chair
+I set the direction and someone else buys the compass
+I believe in radical candour, travelling downwards
+I ask the big questions so others can find small answers
+I wake up at 4 a.m. so that you know about it
+I never lose, I either win or take a sabbatical
+I walk the talk, mostly to the car
+I lead from the front of the slide deck
+I empower everyone to agree with me
+I have read the first chapter of many books
+I see around corners, which is why I missed the wall
+I give credit where credit is due, net ninety days
+I don't have all the answers, but I do have all the airtime
+I hire slowly, fire fast and lunch at length
+I am the chief reminder officer of our purpose
+I measure twice and cut headcount once
+I'm not here to be liked, but please fill in the survey
+I carry the vision, and facilities carries everything else
+# This is not {}, it's {}.
+a cost cut|an investment in fewer costs
+a reorg|a journey with new boxes
+a crisis|a plot twist
+a mistake|an uninvited experiment
+a pivot|a straight line with character
+a cut in benefits|a detox
+a delay|a strategic pause
+a U-turn|a full-circle moment
+a merger|a marriage with a synergies target
+an excuse|a contextual headwind
+a pay freeze|salary stability
+a guess|executive intuition
+a rebrand|the same company with rounder letters
+a coin toss|a stochastic governance framework
+a sprint|a marathon made of sprints with no water
+a job|a calling that calls after 8 p.m.
+a target|a stretch ambition with consequences
+a slide|a statement
+indecision|optionality
+a monologue|a dialogue I'm carrying
+a bubble|a spherical growth opportunity
+a yes-man culture|a high-alignment environment
+nepotism|a deeply rooted referral programme
+a pyramid|a triangular growth community
+# If you're not {}, you're {}.
+growing|dying, or in accounting
+disrupting|being disrupted
+failing|not failing hard enough
+part of the solution|on the distribution list
+at the table|on the menu
+moving forward|in the way of my slide
+embarrassed by version one|working in compliance
+uncomfortable|not on the leadership track
+measuring it|probably enjoying it
+scaling|just working
+making waves|a very expensive buoy
+on the bus|getting a farewell card
+thinking in platforms|thinking in products, like an animal
+adding value|adding attendees
+breaking things|reading the manual
+telling your story|leaving it to the auditors
+burning cash|not taking the vision seriously
+ahead of the curve|the curve
+replying all|hiding something
+transforming|merely functioning
+selling|being sold, probably to a private equity firm
+all in|in all likelihood on a transition plan
+iterating|just being consistent, and nobody claps for that
+paranoid|missing the third agenda item
+# Going forward, {}.
+we will be going forward
+everything is a priority, in order of volume
+every decision will be data-inspired
+we'll communicate changes shortly after they've happened
+let's treat hope as a leading indicator
+lunch is a stakeholder touchpoint
+we'll have one source of truth per department
+we are retiring the word "problem" and several people who used it
+transparency will be handled confidentially
+all roads lead to the platform
+we'll be customer-centric within office hours
+every sprint will end with applause
+the roadmap will be more of a mood board
+we'll replace hierarchy with a new hierarchy
+innovation takes place on Thursdays from two to three
+we will say no to more things, starting with questions
+the word "budget" becomes "belief"
+each team owns its outcome and I own the outcomes that go well
+feedback should be submitted as praise
+we will reward risk-takers who took the right risk
+quality is everyone's job, so we've dissolved the quality team
+we'll decide faster, pending a decision on how
+offsites will take place on site
+our values will be available in dark mode
+# I'm not saying {}, I'm saying {}.
+no|not in this fiscal year
+it's impossible|it needs a champion with nothing to lose
+work weekends|be passionate on Saturdays
+you're wrong|let's explore a world where I'm right
+it's your fault|you have full ownership
+we're broke|we're cash-light
+I forgot|it lost priority organically
+it's a bad idea|I'd love to see you defend it to the board
+we copied it|we were inspired at high resolution
+cancel it|let it thrive elsewhere
+hurry|what would this look like if it were already done
+it's a cult|there's a jacket
+I don't understand|explain it to the room
+we're late|the market is early
+we have no plan|the plan is emergent
+AI will take your job|AI will take your parking space first
+it's urgent|I've already announced it
+it's magic|there's a consultant
+fire the consultants|hire consultants to look into it
+it's simple|I'd like someone else to do it
+panic|prepare your face
+trust the process|there's no other option
+sell the furniture|let's go asset-light
+it's political|book a room without windows
+# Our people are our greatest asset, {}.
+and assets get depreciated
+which is why we count them every quarter
+right after the building
+and that's why they're on a spreadsheet
+followed closely by the coffee machine, which works
+so please return yours by Friday
+and we've just refinanced
+except on the balance sheet, where they're a cost
+and I know almost four of them by name
+until the robots pass procurement
+hence the pizza
+and I tell them so in a pre-recorded video
+which makes attrition a form of dividend
+so we've insured the good ones
+as our agency wrote on the wall
+and the wall was not cheap
+subject to impairment testing
+and the greatest assets work through lunch
+says the poster in the empty office
+so let's sweat them responsibly
+# The {} has left the station, and {}.
+AI train|we're sprinting along the platform with a slide deck
+innovation train|we're still tendering the ticket machine
+transformation train|the dining car is fully booked by consultants
+growth train|the brakes were a cost item
+synergy train|nobody told either of the two engines
+cloud train|it is now, confusingly, in the sky
+agile train|it stops every two weeks to talk about stopping
+sustainability train|I followed it by private jet
+hype train|I have the window seat
+talent train|it's calling at all of our competitors
+change train|the track is still in draft
+quantum train|it both has and has not
+blockchain train|everyone has a copy of the ticket
+culture train|attendance is voluntary and recorded
+feedback train|it only runs downhill
+digital train|I've had the timetable printed
+efficiency train|we've removed the seats
+rebranding train|it's the same train in teal
+customer train|we hope to meet it at the next station
+strategy train|I'm told the destination is to follow
+# In this market, {}.
+cash is king and I am its regent
+you need to be a shark with a sustainability report
+attention is the scarcest resource, after the money
+only the agile survive, and also the very rich
+standing still is moving backwards at scale
+the brave get rewarded and the careful get quoted
+everybody is a tech company, even the bakery
+size doesn't matter unless you're being acquired
+there are no safe bets, only confident ones
+you skate to where the puck will be and expense the skates
+loyalty is a subscription
+we need to be a painkiller, not a vitamin, and definitely not a side effect
+good news travels fast and bad news travels by press release
+the early bird gets the term sheet
+trends come and go, but invoices remain
+volatility is just energy without a mentor
+differentiation means a different shade of blue
+a strong brand forgives a weak product
+you either ride the wave or you fund a wave study
+the winner takes it all and then writes the book
+price is what you pay and value is what we announce
+we compete on excellence, or failing that, on font size
+the only constant is change, and the change is constantly late
+pessimists sound smart and optimists get stock grants
+# I'd rather {} than {}.
+regret a decision|read a proposal
+lose money boldly|earn it quietly
+have ten people who believe|a hundred who have read the contract
+hear the truth|hear it before lunch
+make a wrong call|return one
+hire a rock star|fix the stage
+apologise at scale|test at small scale
+be misunderstood|be summarised
+inspire a movement|approve a holiday request
+kill a good project|feed a great one
+be the dumbest person in the room|leave the room
+break the rules|find out where we store them
+build a rocket|repair the lift
+own ten percent of a dream|one hundred percent of a spreadsheet
+have a hard conversation|have it myself
+be lucky|be benchmarked
+change the world|change the toner
+be in the arena|in the arena's budget meeting
+ship on Friday|think about Saturday
+have a moonshot|have a look at the actual moon invoice
+set the pace|check who is still behind me
+trust the team|find out what they're doing
+be bold in teal|be right in grey
+burn out|fade into middle management
+# {}, and that's what I call leadership.
+I shared the blame equally among those present
+I asked for a volunteer and then named one
+I turned a no into a workshop
+I cancelled a meeting by calling a bigger one
+I cried in the town hall, on cue
+I said "great question" and left through the kitchen
+I slept on it, and so did the board
+I replaced the plan with a plant
+I approved it without scrolling
+I read the room and then read it my slides
+I gave everyone a voice and a mute button
+I let the intern present the bad news as a growth opportunity
+I learned everybody's name tag
+I put my own oxygen mask on and then left the plane
+I made it look like consensus
+I took the stairs once and wrote an article about it
+I replied "noted" and an entire division moved
+I nodded at a chart that was upside down
+I delegated my gratitude to a chatbot
+I closed the loop, the office and the pension scheme
+I flipped a coin and commissioned a report on the coin
+I skipped lunch so that others could skip theirs
+I made a promise, and later I made a different promise
+I said "we" when it went wrong
+# {} is not a strategy, but {}.
+Hope|it is within budget
+Luck|I've put it on the roadmap
+Panic|it does get people into the room
+Waiting|we're getting very good at it
+Copying|it has excellent time to market
+Shouting|it cascades well
+Coffee|it is the closest thing we have
+Optimism|it tested well with investors
+Denial|it bought us two good quarters
+A logo|it is on the strategy
+Buying a competitor|it does end the conversation
+A hashtag|it has more followers than we do
+Growth|it hides a lot
+A deck|it has a slide called Strategy
+Improvisation|the band is already playing
+Cutting costs|it photographs well in Excel
+Being nice|we could pilot it in one region
+A podcast|I already bought the microphone
+AI|please don't tell the shareholders
+Charisma|it got me this far
+Free fruit|retention went up by one banana
+A gut feeling|mine has a corner office
+Revenge|it would explain the acquisition
+Tradition|it has a very low cost of change
+# What got us here {}.
+won't get us there, and there is where I've booked the hotel
+was mostly luck, so let's scale the luck
+is now a case study with the names removed
+has asked to leave with immediate effect
+was a founder, a garage and a much lower interest rate
+won't fit in the new office
+was teamwork, before we optimised it
+is legally prevented from commenting
+needs a rebrand and possibly a lawyer
+was courage, and what gets us further is a steering committee
+can't be reproduced under current regulations
+is still running on a server under Martin's desk
+was a typo in the pricing table
+was hard work, which we're now sunsetting
+was the customer, whoever that was
+was saying yes, so now we have a department for no
+is exactly what we outsourced last spring
+was a bold bet, and here is a very uncomfortable place
+retired in March and took the password along
+was a single spreadsheet, may it never be sorted
+# At heart, we are {}.
+a tech company with trucks
+a start-up with four thousand approval steps
+a family business without the family
+a people company with an algorithm
+a purpose company with a purpose-shaped hole
+storytellers with a warehouse
+a platform that hasn't noticed any users
+innovators with a very strong legal department
+explorers with a fixed desk policy
+rebels in matching fleece vests
+a customer company, by appointment
+a learning organisation that keeps failing the exam
+optimists with an overdraft
+a media company that happens to make screws
+pirates with a travel expense policy
+a data company, once we find the data
+craftspeople, which is why we outsourced the craft
+an AI company with a large manual workaround
+a lean company with nine levels of management
+disruptors who start at nine and stop for fondue
+builders, mostly of slides
+a wellness company for shareholders
+a sustainable business, especially the grudges
+underdogs with a private lift
+# {} doesn't sleep, so {}.
+Innovation|please bring a blanket
+The market|neither should your calendar
+Our competition|I've sent them a camomile basket
+Data|we've put it in a lake
+Excellence|we've booked it a wellness day
+Risk|I've asked it to join the board
+Ambition|expect my email at 3 a.m.
+Change|we've hired a night manager for it
+Compliance|don't look it in the eye
+The algorithm|let's not mention overtime near it
+Reputation|I've turned off the comments
+Growth|we gave it an energy drink and a target
+Our purpose|the night shift is meaningful too
+Inflation|let's send it the invoice
+The board|I've learned to nap with my eyes open
+Momentum|we've removed the brakes and the beds
+Technology|we're restarting it tomorrow
+Legacy|I'm having the statue lit
+Quality|it's looking a bit tired
+The cloud|we'll be billed until morning
+# {} is a journey, not {}.
+Transformation|a refundable ticket
+Leadership|a parking space, though mine is by the door
+Excellence|something you'll find in the shared drive
+Profitability|a promise we made in writing
+Trust|a feature we can ship this quarter
+Culture|a ping-pong table, but we did buy the table
+Digitalisation|the scanner on the second floor
+Quality|a department any more
+Innovation|a room with beanbags, as the invoice suggested
+Agility|an excuse, except on Wednesdays
+Purpose|a line item, but finance is open to it
+Diversity|a stock photo we've used four times
+Success|a destination, so stop asking when we get there
+Customer satisfaction|a survey with one button
+Sustainability|a leaf on the packaging
+Onboarding|a login that works on day one
+Growth|a straight line, so I've had the axis bent
+Security|a sticky note, since the audit
+Work-life balance|a benefit you can claim retroactively
+Strategy|a document, and nobody can find the document
+# Don't bring me {}, bring me {}.
+problems|solutions I can present as mine
+data|a feeling with a chart around it
+excuses|excuses in the corporate template
+details|a colour, preferably green
+options|the option I already chose
+bad news|good news with a footnote
+a forecast|a forecast that likes me
+questions|a quote I can post
+a budget|a bargain with a vision
+risks|risks that happen after my contract
+a report|a one-pager, and then half of that
+facts|momentum
+a pilot|a rollout that failed quietly
+complexity|three bullet points and an icon
+a compromise|a victory for both of my opinions
+coffee|a disruptive hot beverage experience
+reality|a roadmap out of it
+the invoice|the value story behind the invoice
+an apology|an action plan with a teal header
+criticism|champagne and context
+# Think of it as {}.
+an investment in future excuses
+Uber for things that already work
+a gym membership for the organisation, which we also won't use
+a Swiss Army knife, but only the toothpick
+an iceberg, where the invoice is underwater
+chess, but the pieces have unions
+jazz, with a procurement process
+a garden we're about to pave
+open-heart surgery during a team lunch
+a buffet where everything is strategy
+a lighthouse project, mostly rocks
+a relay race where nobody has trained the handover
+the iPhone moment of stapling
+a bridge, with the other bank still under negotiation
+a snowball with shareholders
+fishing where the fish have signed an NDA
+an orchestra in which everybody is first violin
+a marriage counsellor for spreadsheets
+a rocket whose windows are still in procurement
+a lemonade stand after three funding rounds
+Lego without the instructions, the pieces or the fun
+a fondue, where whoever loses the bread runs the project
+a flywheel, although at the moment it's mostly a wheel
+a puzzle whose box shows a different picture
+# {} until {}.
+Fake it|the audit
+Disrupt|somebody calls security
+Align|nobody has an opinion left
+Iterate|the budget achieves closure
+Smile|the earnings call is over
+Pivot|you're facing the original direction
+Delegate|it comes back as your idea
+Scale|something falls off
+Empower people|they start using it
+Say "exciting times"|they are
+Trust the process|the process resigns
+Keep it simple|it reaches the second committee
+Push the envelope|it reaches the mailroom
+Nothing is final|it's in the all-hands, and then nothing is
+Stay humble|the keynote
+Listen to the customer|they mention the price
+Raise the bar|nobody can reach the drinks
+Challenge the status quo|it's your status
+Work smart|someone asks how
+Dream big|finance wakes up
+Keep the momentum|we find out what it hit
+It's a pilot|everybody depends on it
+We're a flat organisation|somebody wants a pay rise
+Keep pedalling|someone locates the bicycle
+# Nobody ever {}.
+got promoted for reading the terms and conditions
+changed the world with a realistic timeline
+built a cathedral by asking the bricks
+regretted a workshop, in writing, while employed here
+won a race by updating the risk register
+wrote a biography about someone who followed the process
+remembers the quarter, only the quarter-zip
+put "was sensible" on a magazine cover
+asked Columbus for a business case, and look at him, wrong continent, great brand
+scaled by saying "let me check"
+became a visionary by looking at the actuals
+inspired a nation with a pivot table
+missed a deadline that had no date
+cancelled a subscription by loving it too little
+questioned a strategy with a triangle in it
+drowned in a data lake we had no access to
+got lost while standing still, but they did get overtaken
+disrupted an industry from a middle seat
+moved a mountain without a change request
+sold a dream with an error margin
+fell off a ladder that had been removed for efficiency
+finished second and got a keynote
+hugged a dashboard, and that is what we must change
+went viral for steady operational improvement
+# For this, I have {}.
+zero evidence but tremendous energy
+a framework, a metaphor and a flight to catch
+a mandate from the board and a mood from breakfast
+total conviction, valid until Thursday
+a three-letter acronym and no idea what it stands for
+the full support of everyone who has not been told
+a vision so clear that I can't see anything else
+a blank cheque, and the emphasis is on blank
+a war room, a peace room and no rooms available
+a triangle on a slide, and people love triangles
+the appetite, the runway and a badge that no longer works
+a sponsor, a champion, an owner and nobody to do it
+two consultants and three opinions
+a gut feeling that survived peer review by my gut
+a quote by Churchill that he never said
+an executive summary of a book I was given
+a very strong slide 14
+the courage of someone with a severance package
+a burning platform, and facilities has been informed
+a heat map, and it's warm
+a clear yes from people who report to me
+a placeholder where the reasoning goes
+a tiger team, currently on annual leave
+an 80/20 rule, and we're in the other 80
+# The key is to {} without {}.
+grow|getting any bigger
+change everything|anyone noticing
+listen|being influenced
+innovate|trying anything new
+cut costs|touching the jet
+be transparent|showing anything
+fail|it being called that
+decide|leaving fingerprints
+be bold|surprising legal
+care deeply|a budget code
+promise|a verb
+lead|looking behind you
+scale|asking what
+be authentic|deviating from the script
+move fast|arriving
+win|having to define winning
+simplify|removing anything that was mine
+be present|being available
+empower|handing over any power
+apologise|admitting that something happened
+personalise|using anybody's name
+monetise|mentioning money
+automate|asking the person who does it
+take risks|any of them being mine
+# I've been told {}.
+I inspire people, mostly to update their profiles
+the dashboard is green, and I didn't ask who painted it
+we have a culture of honesty, off the record
+our app has users, and one of them is not my mother
+there is a warehouse, and I'd love to see it one day
+the strategy is on page 47 and so is the recipe
+the interns are running production, so congratulations to them
+my emails are motivating, by people who report to me
+we are number one in a category we defined last week
+the numbers are directionally numbers
+we've achieved synergy, and it smells like burning
+our values rhyme in German
+the engineers are thrilled, which is how I read their silence
+that's not what "blockchain" means, but I respectfully disagree
+somebody here knows how the invoicing works, and we must never upset them
+I should smile more in the redundancy videos
+we have reached product-market acquaintance
+the pilot was a success, apart from the results
+employees have named a meme after me, so engagement is up
+there's a slide for that
+the merger went well, and both people who understood it have left
+AI wrote our mission, and it asked to be removed from the credits
+we're best in class, and the class has been cancelled
+the answer is in the data, and the data is on holiday
+# {}. Period. Comma.
+Customer first
+Execution is everything
+We do not do politics here
+Quality is not negotiable
+Ownership matters
+Nobody is bigger than the brand
+We are not for sale
+There will be no further changes
+Integrity is in our DNA
+We finish what we start
+Safety comes first
+Feedback is a gift
+There is no plan B
+Every voice counts
+People over process
+We keep our promises
+Focus means focus
+The strategy is final
+I don't do buzzwords
+Results speak for themselves
+# Remember: {}.
+diamonds are made under pressure, and so are resignations
+a goal without a date is a dream, and a dream with a date is a Gantt chart
+Rome wasn't built in a day, but they also didn't have a project office
+you miss all the shots you put in the backlog
+a smooth sea never made a skilled consultant
+teamwork makes the dream work and the dream works nights
+if you want to go fast, go alone, and if you want to go far, get a company car
+the second mouse gets the cheese and the first one gets a LinkedIn post
+every wall is a door if your facilities budget allows it
+you can't spell "culture" without "cult"
+great minds think alike, and that's how we ended up with this board
+when one door closes, it's usually the badge system
+you eat an elephant one stakeholder at a time
+feedback is a gift, and I've kept the receipt
+the best time to plant a tree was twenty years ago, and the second best is after the Q4 results
+a chain is only as strong as its latest press release
+pressure is a privilege, so you're welcome
+if everything seems under control, you're probably not in the group chat
+ideas are cheap, so please have more of them
+comfort zones have excellent chairs, but nothing grows there
+you can't make an omelette without a cross-functional egg team
+ships are safe in harbour, but that's not where the naming ceremony is
+a leader is a dealer in hope, with a non-refundable deposit
+whoever chases two rabbits needs a rabbit programme manager
+# My biggest learning is {}.
+that "learning" can be plural if you say it from a stage
+that I was right too early
+that every failure has a slide and every slide has a friend
+that humility is my greatest superpower
+never to ask a room full of engineers "any questions?"
+that people don't leave companies, they leave parking garages
+that trust takes years to build and one reply-all to lose
+that spreadsheets have feelings, and most of them are negative
+that you can't outsource thinking, but you can offshore it
+that you should always read page two
+that silence in a meeting means yes, or a muted microphone
+that nobody knows anything, and that this can be billed by the hour
+that a town hall is neither a town nor a hall
+that my calendar has a stronger opinion than I do
+that a yes in the hallway is a no in the minutes
+that growth hurts, and that it usually hurts someone else first
+that the real KPI was the friends we restructured along the way
+that sorry is a complete sentence, according to legal
+that you should never pivot on a full stomach
+that the coffee is better at our competitors
+# We should {} before {}.
+declare victory|the metrics load
+align on the wording|we align on the meaning
+announce it|somebody builds it
+celebrate|we look at the churn
+hire a Head of AI|the AI hires one
+rename the project|anyone googles it
+fix the culture|the culture fixes us
+raise prices|we raise expectations
+book the stage|we have something to stand on it for
+ask the customer|we tell the customer what they said
+form a task force|the task finds out
+trademark it|we understand it
+lock in the learnings|they lead to conclusions
+sunset the product|it dawns on people
+get buy-in|they find out what they bought
+take the group photo|the restructuring
+set the KPIs|we see the results, or shortly after
+order the merchandise|we change the name again
+define done|somebody finishes
+print the values|we lose another one
+invest in trust|the investigation
+simplify the org chart|it becomes sentient
+start the car|the vote is counted
+leave|the Q&A
+# With all due respect, {}.
+the respect is due at the end of the quarter
+that sounds like a you-opportunity
+I stopped reading at "however"
+facts are just opinions with a lanyard
+the customer is not in this meeting, and lucky them
+we can't let maths dictate our ambition
+your calendar still shows a lunch break
+physics is a legacy constraint
+that's a very bottom-up way to look at gravity
+you're bringing logic to a vision fight
+expertise is exactly what's holding us back
+a budget is a social construct
+the law is more of a guideline with sirens
+if it were a good idea, I'd already have had it
+that's a Tuesday problem, and we're a Friday company
+your risk is my keynote
+logic is a very 2019 approach
+nobody buys a drill for its documentation
+the competition doesn't ask questions like that, may they rest in peace
+that's a great point, and I'll be making it myself later
+your concern has been heard, tagged and archived
+no plan survives contact with my calendar
+reality is only one of several scenarios
+experience is what you call it when the training budget is gone
+# {}, but make it {}.
+Same strategy|human-centric
+Less money|more meaningful
+Monday|a movement
+The old product|AI-native
+A fax machine|cloud-first
+Panic|purposeful
+A queue|a premium waiting experience
+An apology|a campaign
+A spreadsheet|an ecosystem
+Email|immersive
+A handshake|scalable
+A photocopier|a platform
+Bureaucracy|frictionless
+A price increase|a love letter
+A cubicle|an innovation habitat
+Common sense|proprietary
+A to-do list|an operating model
+A nap|a strategic recharge
+A chatbot|a Chief Empathy Officer
+A mistake|a TED talk
+A desk|hot
+A rumour|a roadmap
+The truth|on brand
+Water|a subscription
+# If {}, we would {}.
+strategy were easy|have had one by now
+I had a franc for every pivot|finally be profitable
+Henry Ford had listened to customers|be selling horses with an app
+we knew what we were doing|not be calling it innovation
+meetings were revenue|be a trillion-dollar company
+slides could fly|be an airline
+patience paid interest|still not have the patience
+enthusiasm were billable|have fired the sales team by now
+the walls could talk|ask them to sign an NDA
+everyone rowed in the same direction|notice the anchor
+we had listened to the experts|be right, but where's the story in that
+failure were an option|have ordered it with fries
+it were about the money|be having this chat on a boat
+we only did what makes sense|have very short agendas
+trust could be bought|be negotiating a volume discount
+excellence were a person|have made it redundant in the second wave
+our values were a password|be asked to add a number
+we stopped having meetings|have to find out who works here
+the vision had wheels|still need a parking permit
+ideas were electricity|be off the grid
+# Success is {}.
+ninety percent showing up and ten percent having it recorded
+a team sport with a single trophy cabinet, mine
+what happens when preparation meets a generous definition
+a lousy teacher, but failure doesn't cater
+rented, and the landlord is the stock market
+going from failure to failure without losing the company card
+the sum of small efforts by other people
+a mountain, and I took the cable car
+never final, unlike the invoice from the agency
+when nobody asks for the baseline
+a habit, like biting the hand of the auditor
+measured in lives touched and shares vested
+a decision, and I've decided we had it
+loud, blurry and well catered
+simply failure with better PR
+best served with a graph that starts at ninety-eight
+the shadow of a very well-lit person
+like fondue: hot, communal and hard to clean up after
+contagious, so we've moved it to a separate floor
+a lagging indicator of my LinkedIn activity
+# {}: that's our moat.
+Nobody understands our pricing
+Our customers can't find the cancel button
+Every process depends on Sandra
+Even we can't copy our product
+We've been wrong for longer than anyone else
+The onboarding takes eleven months
+Our documentation is a legend, in that it's a myth
+The API has a dress code
+Our contract has more pages than our product has users
+We replaced the roadmap with vibes
+No competitor wants this market
+Our data is so messy that nobody would steal it
+We hold a patent on the meeting
+The logo is technically a trap
+Our software only runs on the CFO's laptop
+We answer the phone, eventually
+The integration is a person called Kevin
+We know a guy at the ministry
+Our office is genuinely hard to find
+We say no before the customer has finished speaking
+# Between you, me and {}, {}.
+the all-company channel|this is strictly confidential
+the shareholders|I thought EBITDA was a yoga pose
+the minutes|let's not have minutes
+the coffee machine|it's the only one here with a working process
+the HR business partner|this conversation is a safe space until it isn't
+the recording|I'm a big fan of spontaneity
+the lamp post|the lamp post has the better business case
+the AI notetaker|it has been promoted
+the consultants|we could have asked anyone for that triangle
+the board|I've never opened the board portal
+the auditors|creativity has its place
+the interns|the interns are carrying us
+the ficus|only one of us is photosynthesising value
+the finance team|I round with my heart
+my horoscope|this is a strong month for acquisitions
+the lift doors|my pitch ran out on the third floor
+the press office|I've already said too much, and on brand
+the works council|I love surprises
+our lawyers|allegedly
+the coffee|we've stopped being a flat organisation
+# {} at the speed of {}.
+Trust|procurement
+Innovation|a signed form
+Change|the slowest sceptic
+Decisions|a sinking headline
+Growth|other people's money
+Agility|the change advisory board
+Empathy|an automated reply
+Communication|rumour
+Learning|repeated mistakes
+Hiring|a background check on Mars
+Transformation|continental drift, but with branding
+Collaboration|seven time zones and one microphone
+Delivery|an apology email
+Insight|a loading spinner
+Disruption|a quarterly newsletter
+Accountability|a departing taxi
+Leadership|a golf cart
+Excellence|the hotel Wi-Fi
+Value creation|a stapler
+Strategy|autocomplete
+# I didn't become CEO by {}.
+reading the attachment
+knowing how the printer works
+asking what the acronym means
+letting facts interrupt a good arc
+saying "it depends", although it depends
+eating lunch at a table without a purpose
+finishing other people's sentences, but I do own them
+having a plan, and I plan to keep it that way
+replying to emails with more than a thumbs-up
+letting the perfect be the enemy of the bonus
+being good at Excel, as you'll have noticed
+being afraid of heights, valuations included
+taking the first no, the second no or the court order for an answer
+counting to ten when I could count on others
+waiting for the slides to load
+splitting the bill
+staying in my lane, or parking in it
+working in this company
+wearing a tie to a vest fight
+understanding the question, but I admire that you asked it
+# {}, full stop, new quarter.
+We missed the target with great accuracy
+We rebuilt the house and forgot the stairs
+We moved the needle, and it was load-bearing
+We put the customer in the centre and walked around them
+We cut the fat, the muscle and the catering
+We found the root cause and gave it a promotion
+We hit every milestone, some of them quite hard
+We closed the gap by moving the other side
+We turned insights into slides and slides into silence
+We achieved more with less, mostly less
+We learned a lot and wrote none of it down
+We aligned everyone on the wrong date
+We opened a new market and it was closed on Mondays
+We unlocked the potential and can't find who took it
+We beat expectations that we'd lowered on Tuesday
+We onboarded the vision and offboarded the visionary
+We retired the legacy system and it came back as a consultant
+We put wheels on it, then guardrails, then a wake-up call
+We took the bull by the horns and the bull has a lawyer
+We broke the ice and it was the floor
+# The board asked for {}, so I gave them {}.
+numbers|adjectives
+clarity|a longer deck
+a successor|a chatbot with my haircut
+accountability|a very detailed organigram
+growth|a graph with a cropped axis
+patience|a countdown
+a risk report|a trust fall
+savings|the names of the plants we let go
+a vision|my optician's prescription, and they approved it
+proof|a testimonial from my mentor, who is also me
+focus|eleven focus areas
+the truth|the director's cut
+an AI strategy|a subscription
+results|resonance
+a timeline|a feeling of autumn
+a plan|a plan to plan, with a plan for the planning
+humility|the best humility they have ever seen
+an explanation|a reception with small sandwiches
+# Every {} is a {} in disguise.
+crisis|LinkedIn post
+customer complaint|focus group
+Monday|kick-off
+server outage|digital detox
+resignation|headcount saving
+typo|rebrand
+argument|workshop
+lawsuit|partnership discussion
+coffee break|steering committee
+empty office|remote-first strategy
+wrong invoice|upsell
+budget hole|moonshot
+fire drill|team event
+awkward silence|consensus
+password reset|fresh start
+unread email|delegated decision
+broken lift|wellness programme
+intern|future whistle-blower
+# {} walks into a boardroom, and {}.
+A strategy|nobody recognises it
+A budget|only half of it walks out
+A fact|it is asked to wait outside
+A consultant|three invoices walk out
+A deadline|everyone looks at their shoes
+A good idea|it leaves as a committee
+A customer|security is very polite about it
+An engineer|the word "actually" costs us two hours
+A KPI|it leaves with a more flattering definition
+An AI agent|it asks who in here actually does anything
+A purpose|it's told the seat is taken by a lawyer
+A paradigm|it leaves shifted
+A synergy|it turns out to be two redundancies in a coat
+A whistle-blower|suddenly everyone loves music
+A Swiss compromise|everybody is equally unhappy and on time
+A mission statement|nobody can finish the sentence
+A bad quarter|we introduce it as a transition year
+A yes|by the end it's a maybe with a sponsor
+A pie chart|we argue about lunch

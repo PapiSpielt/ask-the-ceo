@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="A CEO in a suit whose head is a coin, with a check mark and a cross for eyes">
+  <defs>
+    <clipPath id="tile"><rect width="512" height="512" rx="104"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="512" height="512" fill="#0f8b8d"/>
+    <!-- suit -->
+    <path d="M40 512c0-92 62-142 150-158h132c88 16 150 66 150 158z" fill="#16213e"/>
+    <path d="M194 340h124l-62 172z" fill="#fff"/>
+    <path d="M190 350l-34 42 38 18-18 24 80 78-52-160z" fill="#25345c"/>
+    <path d="M322 350l34 42-38 18 18 24-80 78 52-160z" fill="#25345c"/>
+    <!-- tie -->
+    <path d="M234 372h44l-10 30 20 82-32 40-32-40 20-82z" fill="#e63946"/>
+    <!-- coin head -->
+    <circle cx="256" cy="206" r="164" fill="#b8741a"/>
+    <circle cx="256" cy="198" r="164" fill="#ffc93c"/>
+    <circle cx="256" cy="198" r="138" fill="none" stroke="#e09f1f" stroke-width="10" stroke-dasharray="4 14" stroke-linecap="round"/>
+    <!-- eyes: yes and no -->
+    <g fill="none" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M156 176l24 26 44-54" stroke="#1b8a3a"/>
+      <path d="M292 150l50 50m0-50l-50 50" stroke="#d62839"/>
+      <!-- confident smirk -->
+      <path d="M194 254c40 32 92 28 126-14" stroke="#16213e" stroke-width="18"/>
+    </g>
+  </g>
+</svg>

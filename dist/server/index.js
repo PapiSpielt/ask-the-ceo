@@ -36436,11 +36436,11 @@ function toError(value) {
 // package.json
 var package_default = {
   name: "ask-the-ceo-mcp",
-  version: "1.0.1",
+  version: "1.0.2",
   type: "module",
   description: "A fully autonomous CEO as a local MCP server",
   author: "PapiSpielt",
-  license: "MITNC-1.1",
+  license: "LicenseRef-MITNC-1.1",
   repository: {
     type: "git",
     url: "git+https://github.com/PapiSpielt/ask-the-ceo.git"

@@ -1,6 +1,6 @@
 {
   "name": "ask-the-ceo-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "module",
   "description": "A fully autonomous CEO as a local MCP server",
   "author": "PapiSpielt",

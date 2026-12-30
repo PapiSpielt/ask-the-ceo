@@ -36433,6 +36433,51 @@ function toError(value) {
   return value instanceof Error ? value : new Error(String(value));
 }
 
+// package.json
+var package_default = {
+  name: "ask-the-ceo-mcp",
+  version: "1.0.1",
+  type: "module",
+  description: "A fully autonomous CEO as a local MCP server",
+  author: "PapiSpielt",
+  license: "MITNC-1.1",
+  repository: {
+    type: "git",
+    url: "git+https://github.com/PapiSpielt/ask-the-ceo.git"
+  },
+  homepage: "https://github.com/PapiSpielt/ask-the-ceo#readme",
+  bugs: "https://github.com/PapiSpielt/ask-the-ceo/issues",
+  keywords: [
+    "mcp",
+    "mcp-server",
+    "ceo",
+    "satire"
+  ],
+  bin: {
+    "ask-the-ceo-mcp": "dist/server/index.js"
+  },
+  files: [
+    "dist"
+  ],
+  engines: {
+    node: ">=20"
+  },
+  scripts: {
+    phrases: "node scripts/build-phrases.mjs",
+    build: "node scripts/build.mjs",
+    test: "npm run build && node scripts/test.mjs",
+    prepublishOnly: "npm test",
+    release: "node scripts/release.mjs"
+  },
+  devDependencies: {
+    "@anthropic-ai/mcpb": "^2.1.2",
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/server": "^2.6.0",
+    esbuild: "^0.28.2",
+    zod: "^4.6.7"
+  }
+};
+
 // src/ceo.js
 var import_node_crypto = require("node:crypto");
 
@@ -39481,7 +39526,7 @@ function decide() {
 
 // src/server.js
 serveStdio(() => {
-  const server = new McpServer({ name: "ask-the-ceo-mcp", version: "1.0.0" });
+  const server = new McpServer({ name: "ask-the-ceo-mcp", version: package_default.version });
   server.registerTool(
     "ask_ceo",
     {

@@ -1,10 +1,10 @@
 {
   "name": "ask-the-ceo-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "A fully autonomous CEO as a local MCP server",
   "author": "PapiSpielt",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MITNC-1.1",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/PapiSpielt/ask-the-ceo.git"
@@ -30,7 +30,8 @@
     "phrases": "node scripts/build-phrases.mjs",
     "build": "node scripts/build.mjs",
     "test": "npm run build && node scripts/test.mjs",
-    "prepublishOnly": "npm test"
+    "prepublishOnly": "npm test",
+    "release": "node scripts/release.mjs"
   },
   "devDependencies": {
     "@anthropic-ai/mcpb": "^2.1.2",

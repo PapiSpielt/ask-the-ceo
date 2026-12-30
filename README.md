@@ -28,7 +28,7 @@
 
 Needs Node 20 or newer. No clone, no build step, no dependencies: `npx` fetches one file. We call this *shareholder value*.
 
-**Claude Desktop:** open `ask-the-ceo-mcp.mcpb` and click Install.
+**Claude Desktop:** download [`ask-the-ceo-mcp.mcpb`](https://github.com/PapiSpielt/ask-the-ceo/releases/latest/download/ask-the-ceo-mcp.mcpb), open it and click Install.
 
 **Claude Code**
 
@@ -112,6 +112,7 @@ The original prompt, unedited, like all great leadership:
 npm install
 npm test          # builds, then makes 1000 decisions in seconds
 npm run phrases   # regenerates the phrase lists in src/ from scripts/*.src.txt
+npm run release -- patch   # bumps, tests, tags, then publishes to npm and GitHub
 ```
 
 ## ⚠️ Disclaimer

@@ -2,16 +2,32 @@
   "manifest_version": "0.3",
   "name": "ask-the-ceo-mcp",
   "display_name": "CEO",
-  "version": "1.0.0",
   "description": "A fully autonomous CEO. Answers any yes/no question with total confidence and no information.",
-  "author": { "name": "PapiSpielt" },
+  "author": {
+    "name": "PapiSpielt"
+  },
   "license": "LicenseRef-MITNC-1.1",
   "icon": "icon.png",
   "server": {
     "type": "node",
     "entry_point": "server/index.js",
-    "mcp_config": { "command": "node", "args": ["${__dirname}/server/index.js"] }
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ]
+    }
   },
-  "tools": [{ "name": "ask_ceo", "description": "Ask the CEO any closed yes/no question" }],
-  "compatibility": { "runtimes": { "node": ">=20" } }
+  "tools": [
+    {
+      "name": "ask_ceo",
+      "description": "Ask the CEO any closed yes/no question"
+    }
+  ],
+  "compatibility": {
+    "runtimes": {
+      "node": ">=20"
+    }
+  },
+  "version": "1.0.1"
 }

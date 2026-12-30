@@ -1,10 +1,11 @@
 import { McpServer } from '@modelcontextprotocol/server';
 import { serveStdio } from '@modelcontextprotocol/server/stdio';
 import { z } from 'zod';
+import pkg from '../package.json' with { type: 'json' };
 import { decide, isOpenQuestion } from './ceo.js';
 
 serveStdio(() => {
-  const server = new McpServer({ name: 'ask-the-ceo-mcp', version: '1.0.0' });
+  const server = new McpServer({ name: 'ask-the-ceo-mcp', version: pkg.version });
 
   server.registerTool(
     'ask_ceo',

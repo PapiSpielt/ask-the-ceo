@@ -6,7 +6,9 @@ import { build } from 'esbuild';
 process.chdir(new URL('..', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
 rmSync('dist', { recursive: true, force: true });
 const { metafile } = await build({ metafile: true, entryPoints: ['src/server.js'], bundle: true, platform: 'node', target: 'node20', format: 'cjs', banner: { js: '#!/usr/bin/env node' }, outfile: 'dist/server/index.js' });
-copyFileSync('manifest.json', 'dist/manifest.json');
+// package.json is the only place that holds the version.
+const { version } = JSON.parse(readFileSync('package.json', 'utf8'));
+writeFileSync('dist/manifest.json', JSON.stringify({ ...JSON.parse(readFileSync('manifest.json', 'utf8')), version }, null, 2) + '\n');
 copyFileSync('LICENSE', 'dist/LICENSE');
 copyFileSync('assets/logo.png', 'dist/icon.png');
 
@@ -19,10 +21,10 @@ const bundled = new Set(inputs
   .map((file) => file.match(/^.*node_modules\/(?:@[^/]+\/)?[^/]+/)?.[0])
   .filter(Boolean));
 const notices = [...bundled].sort().map((dir) => {
-  const { name, version, license } = JSON.parse(readFileSync(`${dir}/package.json`, 'utf8'));
+  const { name, version: packageVersion, license } = JSON.parse(readFileSync(`${dir}/package.json`, 'utf8'));
   const files = readdirSync(dir).filter((f) => /^(licen[cs]e|notice|copying)/i.test(f)).sort();
   if (!files.some((f) => !/^notice/i.test(f))) throw new Error(`No license file found for ${name}`);
-  return `${name}@${version} (${license})\n\n${files.map((f) => readFileSync(`${dir}/${f}`, 'utf8').trim()).join('\n\n')}\n`;
+  return `${name}@${packageVersion} (${license})\n\n${files.map((f) => readFileSync(`${dir}/${f}`, 'utf8').trim()).join('\n\n')}\n`;
 });
 // The MCP SDK ships with more packages already inlined, visible only as "//#region" comments.
 // Their license texts live in licenses/. A missing one (say, after an SDK update) fails the build here.

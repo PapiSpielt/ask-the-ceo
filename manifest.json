@@ -2,7 +2,6 @@
   "manifest_version": "0.3",
   "name": "ask-the-ceo-mcp",
   "display_name": "CEO",
-  "version": "1.0.0",
   "description": "A fully autonomous CEO. Answers any yes/no question with total confidence and no information.",
   "author": { "name": "PapiSpielt" },
   "license": "LicenseRef-MITNC-1.1",

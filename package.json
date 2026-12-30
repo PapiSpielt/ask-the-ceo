@@ -4,7 +4,7 @@
   "type": "module",
   "description": "A fully autonomous CEO as a local MCP server",
   "author": "PapiSpielt",
-  "license": "MITNC-1.1",
+  "license": "LicenseRef-MITNC-1.1",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/PapiSpielt/ask-the-ceo.git"

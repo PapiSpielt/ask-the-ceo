@@ -1,6 +1,6 @@
 {
   "name": "ask-the-ceo-mcp",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "mcpName": "io.github.PapiSpielt/ask-the-ceo-mcp",
   "type": "module",
   "description": "A fully autonomous CEO as a local MCP server",

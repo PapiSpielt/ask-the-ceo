@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.PapiSpielt/ask-the-ceo-mcp",
+  "title": "Ask the CEO",
+  "description": "A fully autonomous CEO. Answers any yes/no question with total confidence and no information.",
+  "repository": {
+    "url": "https://github.com/PapiSpielt/ask-the-ceo",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/PapiSpielt/ask-the-ceo/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "version": "1.0.2",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ask-the-ceo-mcp",
+      "version": "1.0.2",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

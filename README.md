@@ -96,6 +96,12 @@ pi mcp add ceo -- npx -y ask-the-ceo-mcp
 
 Then say: *"Ask the CEO if we should rewrite everything in Rust."*
 
+## 🔎 Try before you hire
+
+[![Ask-the-CEO-MCP server on Glama](https://glama.ai/mcp/servers/PapiSpielt/ask-the-ceo/badges/score.svg)](https://glama.ai/mcp/servers/PapiSpielt/ask-the-ceo)
+
+On [Glama](https://glama.ai/mcp/servers/PapiSpielt/ask-the-ceo) you can browse the CEO's one skill, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector). That is more due diligence than most boards do.
+
 ## 🧠 Architecture
 
 One tool, `ask_ceo`. It flips a cryptographically secure coin 🪙 and attaches one of 500 matching reasons, one of 1000 phrases and one of 1000 vision statements. Open questions (what, why, how...) are rejected, because that is what consultants are for.
@@ -112,7 +118,7 @@ The original prompt, unedited, like all great leadership:
 npm install
 npm test          # builds, then makes 1000 decisions in seconds
 npm run phrases   # regenerates the phrase lists in src/ from scripts/*.src.txt
-npm run release -- patch   # bumps, tests, tags, then publishes to npm and GitHub
+npm run release -- patch   # bumps, tests, tags, then publishes to npm, GitHub and the MCP Registry
 ```
 
 ## ⚠️ Disclaimer

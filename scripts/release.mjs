@@ -1,8 +1,8 @@
-// Releases to git, npm and GitHub.
+// Releases to git, npm, GitHub and the official MCP Registry.
 //   npm run release -- patch    bump (patch, minor, major or an exact version), then release
 //   npm run release             release the version in package.json, or finish an interrupted release
 import { execFileSync, spawnSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 process.chdir(fileURLToPath(new URL('..', import.meta.url)));
@@ -26,13 +26,19 @@ if (!succeeds('git', 'merge-base', '--is-ancestor', 'origin/main', 'HEAD')) fail
 if (!succeeds('npm', 'whoami')) fail('Not logged in to npm. Run: npm login');
 const ghReady = succeeds('gh', 'auth', 'status');
 if (!ghReady) console.warn('\n⚠️  GitHub CLI is missing or not logged in, the GitHub release will have to wait.');
+const registryReady = succeeds('mcp-publisher', '--help');
+if (!registryReady) console.warn('\n⚠️  mcp-publisher is missing, the MCP Registry will have to wait.');
 
 const bump = process.argv[2];
 if (bump) run('npm', 'version', bump, '--no-git-tag-version');
-const { name, version } = JSON.parse(readFileSync('package.json', 'utf8'));
+const { name, version, mcpName } = JSON.parse(readFileSync('package.json', 'utf8'));
 const tag = `v${version}`;
 
 if (!succeeds('git', 'rev-parse', '--verify', '--quiet', `refs/tags/${tag}`)) {
+  const server = JSON.parse(readFileSync('server.json', 'utf8'));
+  server.version = version;
+  for (const p of server.packages) p.version = version;
+  writeFileSync('server.json', JSON.stringify(server, null, 2) + '\n');
   run('npm', 'test');
   run('git', 'add', '--all');
   if (!succeeds('git', 'diff', '--cached', '--quiet')) run('git', 'commit', '-m', `Release ${tag}`);
@@ -51,5 +57,14 @@ else run('npm', 'publish', '--ignore-scripts'); // tests ran before tagging
 if (!ghReady) fail(`GitHub release missing. Install the GitHub CLI, run "gh auth login", then: npm run release`);
 if (succeeds('gh', 'release', 'view', tag, '--repo', REPO)) console.log(`\nGitHub release ${tag} already exists.`);
 else run('gh', 'release', 'create', tag, BUNDLE, '--repo', REPO, '--verify-tag', '--title', tag, '--generate-notes');
+
+if (!registryReady) fail('MCP Registry entry missing. Run "brew install mcp-publisher", then: npm run release');
+const entry = `https://registry.modelcontextprotocol.io/v0.1/servers/${encodeURIComponent(mcpName)}/versions/${version}`;
+if ((await fetch(entry)).ok) console.log(`\n${mcpName} ${version} is already in the MCP Registry.`);
+else {
+  run('mcp-publisher', 'wait-for-npm', 'server.json'); // npm needs a moment to show new versions
+  run('mcp-publisher', 'login', 'github');
+  run('mcp-publisher', 'publish', 'server.json');
+}
 
 console.log(`\n🪙 ${tag} is out.`);

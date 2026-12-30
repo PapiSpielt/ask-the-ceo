@@ -36437,6 +36437,7 @@ function toError(value) {
 var package_default = {
   name: "ask-the-ceo-mcp",
   version: "1.0.2",
+  mcpName: "io.github.PapiSpielt/ask-the-ceo-mcp",
   type: "module",
   description: "A fully autonomous CEO as a local MCP server",
   author: "PapiSpielt",

@@ -17,9 +17,8 @@ const read = (cmd, ...args) => execFileSync(cmd, args, { encoding: 'utf8' }).tri
 const succeeds = (cmd, ...args) => spawnSync(cmd, args, { stdio: 'ignore' }).status === 0;
 const fail = (message) => { console.error(`\n❌ ${message}`); process.exit(1); };
 
-// Every build rewrites the .mcpb with new timestamps, so a change to it alone is fine.
-const dirty = read('git', 'status', '--porcelain').split('\n').filter((l) => l && !l.endsWith(` ${BUNDLE}`));
-if (dirty.length) fail(`Commit your changes first:\n${dirty.join('\n')}`);
+const dirty = read('git', 'status', '--porcelain');
+if (dirty) fail(`Commit your changes first:\n${dirty}`);
 if (read('git', 'branch', '--show-current') !== 'main') fail('Switch to main first.');
 run('git', 'fetch', '--tags', 'origin');
 if (!succeeds('git', 'merge-base', '--is-ancestor', 'origin/main', 'HEAD')) fail('main is behind origin/main, pull first.');
@@ -47,7 +46,7 @@ if (!succeeds('git', 'rev-parse', '--verify', '--quiet', `refs/tags/${tag}`)) {
   fail(`${tag} already exists on another commit. Bump the version: npm run release -- patch`);
 } else {
   console.log(`\n${tag} is already tagged here, picking up where we left off.`);
-  run('git', 'checkout', '--', BUNDLE); // release the bundle that was tagged
+  run('npm', 'run', 'build'); // the .mcpb is not in git, so build it from the tagged commit
 }
 run('git', 'push', '--atomic', 'origin', 'main', tag);
 
